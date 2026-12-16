@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 420">
+<defs>
+<g id="bird">
+<path fill="currentColor" d="M-42 232l90-86C67 122 57 14 137 14c49 0 71 38 71 88 0 106-80 148-161 109l-81 39 36-38Z"/>
+<path fill="#fff5db" d="M120 221Q71 113 205 80c16 91-36 132-85 141"/>
+<path fill="#112d39" d="M187 48q22-22 42-12l-22 20 26 6-27 11Z"/>
+<path d="M148 57q7-17 20-5" fill="none" stroke="#112d39" stroke-width="5" stroke-linecap="round"/>
+<path fill="#112d39" opacity=".3" d="M131 116Q83 83 22 191q93 4 109-75"/>
+<path d="M90 220l-6 31m41-29 5 29" stroke="#112d39" stroke-width="5"/>
+</g>
+<g id="note" fill="#112d39"><ellipse rx="11" ry="8"/><path d="M6 0v-42q30 10 19 26l-14-9V0Z"/></g>
+<filter id="dust"><feTurbulence baseFrequency=".49" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<circle cx="275" cy="206" r="179" fill="#ffcd60"/>
+<path d="M8 336Q257 365 531 311" stroke="#163744" stroke-width="2" fill="none"/><path d="M8 350Q257 379 531 325" stroke="#163744" stroke-width="2" fill="none"/><path d="M8 364Q257 393 531 339" stroke="#163744" stroke-width="2" fill="none"/><path d="M8 378Q257 407 531 353" stroke="#163744" stroke-width="2" fill="none"/><path d="M8 392Q257 421 531 367" stroke="#163744" stroke-width="2" fill="none"/>
+<use href="#bird" transform="translate(45 92)" color="#eb563b"/>
+<use href="#bird" transform="translate(482 134) scale(-.79 .79)" color="#27686b"/>
+<use href="#note" transform="translate(292 86) rotate(16)"/><use href="#note" transform="translate(367 113) rotate(-11) scale(.7)"/>
+<use href="#note" transform="translate(67 99) rotate(-12) scale(.75)"/>
+<path fill="#e95438" d="M155 7q3 27 22 29-20 5-22 28-4-24-23-28 20-3 23-29M462 54q1 22 18 25-16 3-18 25-4-21-19-25 17-3 19-25"/>
+<rect width="100%" height="100%" filter="url(#dust)" opacity=".12"/>
+</svg>
