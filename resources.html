@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resources, with honest labels — Quarter Tone</title>
+<meta name="description" content="What to open, grouped by the issue it serves, with three honest provenance labels, the method behind every number, and what is still missing.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap masthead">
+    <a class="wordmark" href="index.html">Quarter&nbsp;Tone<span class="cent">¢</span></a>
+    <nav class="nav" aria-label="Pages">
+      <a href="index.html">The verdict</a>
+      <a href="plan.html">Eight weeks</a>
+      <a href="artists.html">Who sang it</a>
+      <a href="resources.html" aria-current="page">Resources</a>
+      <a href="wall-sheet.html">Wall sheet</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+
+    <section class="page-head" aria-labelledby="res-title">
+      <span class="label">Resources</span>
+      <h1 id="res-title">What to open, and how much to trust it.</h1>
+      <p class="deck">The diagnosis names these resources but prints no addresses. Checked against <span class="mono">fix_plan.md</span> §6 directly: the section contains names, titles and the three markers below, and not one URL. So this page does not invent links. Treat every entry as a name to look up once, not as a citation.</p>
+      <p class="meta">Three labels: <span class="mono">[read]</span> — a research report says it read the page · <span class="mono">[listing]</span> — only a title was seen · <span class="mono">remembered</span> — not checked against anything. The rehearsal report could not open a single address, so none of the “read” labels are first-hand.</p>
+    </section>
+
+    <section aria-labelledby="labels-h" style="margin-top:64px">
+      <div class="subhead">
+        <h2 id="labels-h">How to read the labels</h2>
+        <p>Provenance is part of the resource. A good exercise you cannot check is still a lead, not a recommendation.</p>
+      </div>
+      <div class="provenance-key">
+        <div>
+          <span class="key">[read]</span>
+          <p>A previous research pass says it opened the page and read it. That pass is not this audit, and its claim was not re-checked. Highest confidence here, still second-hand.</p>
+        </div>
+        <div>
+          <span class="key">[listing]</span>
+          <p>Only the title and the one-line description were seen. Enough to know it exists; not enough to know it is any good.</p>
+        </div>
+        <div>
+          <span class="key">remembered</span>
+          <p>Named from memory, with no page opened. The idea may be durable; the current edition, price and address are not confirmed.</p>
+        </div>
+      </div>
+      <p class="body-sm" style="margin-top:26px">No addresses are printed because none were supplied. If you want one, search the name yourself and check who wrote it — the exercise matters less than whether the source is describing singers or selling a course. If a URL ever does arrive, it belongs here with the date it was checked and who checked it.</p>
+    </section>
+
+    <section class="res-group" aria-labelledby="fix1-h">
+      <span class="label">Fix 1 · pitch placement</span>
+      <h2 id="fix1-h">Drone and visual feedback</h2>
+      <p class="why">Use one of these to check a note, then put the screen away and work against the drone. The screen finds the note; the ear keeps it.</p>
+      <ul class="res">
+        <li>
+          <span class="name">A sustained reference tone you make yourself <span class="tag">free</span></span>
+          <span class="note">A tuner app, a keyboard, or a tone recorded once into the phone. It must hold the key you perform in. This is the whole tool; everything below is optional.</span>
+        </li>
+        <li>
+          <span class="name">Vocal Pitch Monitor <span class="tag">[listing]</span></span>
+          <span class="note">Android, free. A live pitch display, useful for the four-second hold. Do not sing at the screen for a whole session.</span>
+        </li>
+        <li>
+          <span class="name">Vocalify <span class="tag">[listing]</span></span>
+          <span class="note">Browser, free. Same job on a laptop; useful when the phone is the recording device and cannot also be the display.</span>
+        </li>
+        <li>
+          <span class="name">Singing Carrots — comfortable range check <span class="tag">[read]</span></span>
+          <span class="note">A minute per person, and you need the numbers for week 0. Use it once, to sanity-check the comfortable mid-voice finding, not as a weekly score.</span>
+        </li>
+        <li>
+          <span class="name">Vocalist exercise library — interval recognition, pitch matching, deliberate pitch drift <span class="tag">[read]</span></span>
+          <span class="note">The “deliberate drift” exercise is the relevant one: it trains hearing a note move away and stopping it, which is issue 3.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="res-group" aria-labelledby="fix2-h">
+      <span class="label">Fix 2 · recording chain</span>
+      <h2 id="fix2-h">Stand, tape, and the settings you turn off</h2>
+      <p class="why">The cheapest fix in the audit is physical. Nothing here needs to be bought except the stand and tape.</p>
+      <ul class="res">
+        <li>
+          <span class="name">A mic stand or a phone clamp at chin height <span class="tag">hardware</span></span>
+          <span class="note">The single largest change available. On a table the phone picks up the room and the case; at chin height, at 1.0–1.5 m, it picks up the voice.</span>
+        </li>
+        <li>
+          <span class="name">Gaffer tape <span class="tag">hardware</span></span>
+          <span class="note">One X on the floor for the singer, one for the phone. Same spot every checkpoint, or the comparison is gone.</span>
+        </li>
+        <li>
+          <span class="name">Your phone’s plain voice recorder <span class="tag">already owned</span></span>
+          <span class="note">Not the camera, not a social app. Turn off noise suppression, voice isolation, auto gain and “enhance” before the first take.</span>
+        </li>
+        <li>
+          <span class="name">The audit’s analysis scripts <span class="tag">already in the audit</span></span>
+          <span class="note">analyze_one.py measures a single file; report.py, takes.py and csvout.py rebuild the tables. Re-run them on the checkpoint takes rather than judging by ear alone — but read the ±6-cent limit first.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="res-group" aria-labelledby="fix3-h">
+      <span class="label">Fix 3 · onsets and drift</span>
+      <h2 id="fix3-h">No product; two drills</h2>
+      <p class="why">Nothing on the list below is worth buying for this. The two drills are in the plan and need only the drone.</p>
+      <ul class="res">
+        <li>
+          <span class="name">Clean onsets <span class="tag">plan, week 2</span></span>
+          <span class="note">On “ah”, start the note on the note with no slide, soft-to-medium, twenty of them on four pitches. Trains the first tenth of a second, where the 17.4-cent instability lives.</span>
+        </li>
+        <li>
+          <span class="name">Stop without dropping <span class="tag">plan, week 2</span></span>
+          <span class="note">Hold a note 5 seconds against the drone and keep the beat rate constant; stop by stopping the air, not by closing the throat. Trains the drift, which reaches 46.8 cents per second.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="res-group" aria-labelledby="fix4-h">
+      <span class="label">Fix 4 · breath and phrase length</span>
+      <h2 id="fix4-h">Breathing, and tone that does not press</h2>
+      <p class="why">These describe supported, unpressed phonation — the thing that gets worse when you sing tired.</p>
+      <ul class="res">
+        <li>
+          <span class="name">SingWise — Breath Management <span class="tag">[read]</span></span>
+          <span class="note">Appoggio, and the two named errors: “tanking up” and pushing rather than allowing. The clamping-the-glottis-to-stop-a-note point maps directly onto the measured within-note drift.</span>
+        </li>
+        <li>
+          <span class="name">Vocalist — Breathing for Singers <span class="tag">[read]</span></span>
+          <span class="note">The lying-down drill, the candle drill and the straw drill. Read one of these two, skim the other; they are not a course.</span>
+        </li>
+        <li>
+          <span class="name">SingWise — Good Tone Production for Singing <span class="tag">[read]</span></span>
+          <span class="note">The four tone faults and the fact that the fix differs for each. Read this before deciding anyone in the group “sounds nasal”.</span>
+        </li>
+        <li>
+          <span class="name">Bumblebee! Rounds &amp; Warm-Ups for Choirs <span class="tag">[listing]</span></span>
+          <span class="note">Warm-ups built as rounds, which trains listening at the same time as the voice — relevant to week 4’s ensemble work. A book, not a link; check the edition before buying.</span>
+        </li>
+        <li>
+          <span class="name">RSCM — free vocal health tips <span class="tag">[listing]</span></span>
+          <span class="note">Short, aimed at community and church choirs. General vocal health, not a diagnosis; not a substitute for a doctor.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="res-group" aria-labelledby="fix5-h">
+      <span class="label">Fix 5 · vibrato</span>
+      <h2 id="fix5-h">Nothing worth a link</h2>
+      <p class="why">Honest answer: the audit has 25 files of vibrato data and no source that tells you which style to choose. Choose one with the group, record it, and compare the two takes. That is the exercise.</p>
+      <ul class="res">
+        <li>
+          <span class="name">A recorded reference you both accept <span class="tag">your own library</span></span>
+          <span class="note">Pick the take with the wobble you want, not the widest one. 33.2 cents reads as a bleat; 0.0 reads as flat. The house style is 10–20 cents at 4–5.5 Hz, on the long notes you choose.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="res-group" aria-labelledby="ensemble-h">
+      <span class="label">Ensemble and human ear</span>
+      <h2 id="ensemble-h">The things a tracker cannot hear</h2>
+      <p class="why">Tone colour, diction, blend and delivery have no metric in this audit. One person with a good ear is worth more than another app.</p>
+      <ul class="res">
+        <li>
+          <span class="name">One paid lesson, two files <span class="tag">the cheapest human ear</span></span>
+          <span class="note">Bring the ordinary take and the group take — a dry vocal would be better still if you ever make one. Ask what they hear before you tell them the numbers.</span>
+        </li>
+        <li>
+          <span class="name">McKinney — The Diagnosis and Correction of Vocal Faults <span class="tag">remembered</span></span>
+          <span class="note">The standard fault-by-fault reference, which is what you want if you are diagnosing from recordings. Named from memory; the edition and availability were not checked.</span>
+        </li>
+        <li>
+          <span class="name">SingWise and Vocalist, bookmarked <span class="tag">[read]</span></span>
+          <span class="note">The two free sites the technique research rated highest, on the grounds that they explain mechanisms rather than offering imagery. Read the exercise, try it once, keep the two that make an audible difference.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="res-group" aria-labelledby="notyet-h">
+      <span class="label">Not yet</span>
+      <h2 id="notyet-h">What to leave closed this month</h2>
+      <ul class="res">
+        <li>
+          <span class="name">Karaoke scoring apps <span class="tag">[listing]</span></span>
+          <span class="note">A score is not a diagnosis. The audit already measures the thing these apps score, with a known ±6-cent limit. Adding a second unknown ruler does not help. In the fun track it is allowed — as a toy, never as a judge.</span>
+        </li>
+        <li>
+          <span class="name">Paid pitch correction <span class="tag">not a fix</span></span>
+          <span class="note">It fixes the recording, not the floor. Nothing in the audit suggests the takes are a release problem.</span>
+        </li>
+        <li>
+          <span class="name">A course, a coach, a new microphone <span class="tag">wait</span></span>
+          <span class="note">The recording fix costs a stand and some tape. Spend eight weeks first; then one lesson will have something specific to correct.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="provenance" aria-labelledby="prov-h" style="margin-top:88px">
+      <div class="subhead">
+        <h2 id="prov-h">Where every number came from</h2>
+        <p>Every figure on the site traces to one of three documents. Nothing was re-measured for the website, and nothing was rounded to look better.</p>
+      </div>
+      <div class="table-wrap">
+        <table class="prov-table">
+          <caption>Claim → source</caption>
+          <thead>
+            <tr><th scope="col">Numbers on the site</th><th scope="col">Source</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Pitch placement, onsets, drift, phrase length, gaps, vibrato, dual mono, SNR, peak, crest, hum</td><td>audio_audit.md, per-file table and §3 findings</td></tr>
+            <tr><td>32 of 38 files, 73.4 minutes, ±6 cents, six unmeasured files</td><td>audio_audit.md §1 and §7</td></tr>
+            <tr><td>Median 24.9 c, p10 17.3, p90 29.0, 50.3% inside 25 c, 28.9% beyond 35 c, signed −1.25 c</td><td>audio_audit.md §3, pitch placement</td></tr>
+            <tr><td>Peak −20.6 to −0.01 dBFS, crest 12.3–29.5 dB, SNR lows 13.1–17.4 dB</td><td>audio_audit.md §3, signal level</td></tr>
+            <tr><td>Onset 17.4 c, IQR 12.5–22.1; drift +8.9 c/s median, worst +46.8 and −52</td><td>audio_audit.md §3, onsets and drift</td></tr>
+            <tr><td>Phrase 8.2 s / 1.1 s / 5.3 s; 0.2–2.4 s gaps; 70–100% breathy joins</td><td>audio_audit.md §3 (8.2 and 1.1); the 5.3 s baseline is training_plan.md §5</td></tr>
+            <tr><td>Vibrato 15.8 c, 4.53 Hz, range 0.0–33.2 c, n=25</td><td>audio_audit.md §3, vibrato</td></tr>
+            <tr><td>Hum 13.2 dB against a 7.4 dB median</td><td>audio_audit.md §3, hum</td></tr>
+            <tr><td>Correlation 1.000 on 18 files</td><td>audio_audit.md §3, dual mono</td></tr>
+            <tr><td>Week 2/4/6/8 targets: 24.9 → 22 → 18 → 16 → &lt;15; 50.3% → 52 → 58 → 63 → 65–70%; onset 17.4 → 16 → 14 → 11 → &lt;10; phrase 5.3 → 5.3 → 5.9 → 6.4 → 6.8</td><td>training_plan.md §5, checkpoint table</td></tr>
+            <tr><td>Three changes, four prohibitions, the resource names and their labels</td><td>fix_plan.md, opening summary and §6</td></tr>
+            <tr><td>Take-to-take variance 12.4 c; 9.6 c first-to-last, smaller than the 12.4 spread; five Bocchi takes 28.5 → 29.1 → 16.7 → 23.9 → 18.9</td><td>fix_plan.md §3</td></tr>
+            <tr><td>Timing is not judged: 23.2 ms quantisation, six onset-to-beat values</td><td>audio_audit.md §3, timing</td></tr>
+            <tr><td>Per-file numbers in the attribution table</td><td>audit/results/audit.csv, embedded unchanged in assets/artists.json</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="method" aria-labelledby="method-h">
+      <div class="subhead">
+        <h2 id="method-h">Method</h2>
+        <p>What was measured, on what, and what the measurement cannot support.</p>
+      </div>
+      <p class="body">Thirty-eight files, 73.4 minutes, 32 measurable. A custom YIN tracker: 2048-frame analysis, 512-sample hop, 70–1100 Hz. Verified against synthetic tones at <span class="num">+6.3 c at 110 Hz, +1.7 c at 220 Hz and +0.7 c at 440 Hz</span> — worst at the bottom of the range, so every pitch figure is quoted at ±6 cents. librosa’s pyin segfaults on these files, which is why the tracker is custom; each file runs in its own process, so one crash cannot take the corpus with it.</p>
+      <p class="body">These are mixes, not stems. On 29 of 32 files the 30–120 Hz band holds 0.0–2.2% of energy, so they are voice-forward and the pitch numbers are usable. That does not make them dry: a backing that doubles the melody can hide an error, and a harmony can displace it. The audit never had a multitrack to separate them.</p>
+      <p class="body">Six files were not measured, and the audit names them: <em>Daddy Daddy Do 2</em> (the beat tracker crashes on it), and <em>EGIRL tutorial</em>, <em>Lemon melon cookie</em>, <em>Malfoid 2</em>, <em>Toxic D2</em> and <em>Writing on the wall D2</em> (not reached inside the time box). Without them, no claim is made about “all the recordings” — only about the 32 that were measured.</p>
+      <p class="body">The analysis says where and how much, never why. Tone colour, diction, delivery, register breaks and timing have no verdict here. Timing needs a click take, and there is not one.</p>
+    </section>
+
+    <section id="missing" aria-labelledby="missing-h">
+      <div class="subhead">
+        <h2 id="missing-h">Still missing</h2>
+        <p>One open question, two recordings the group declined, and two free fixes. Each one changes what the next audit can say.</p>
+      </div>
+      <ul class="missing">
+        <li>
+          <h3>Attribution — now a form, not a blocker</h3>
+          <p>Twelve of the 32 measured files name no singer in the filename: all five <em>Bocchi</em> takes, the four measured <em>EGIRL</em> takes, both <em>Constellation Solo</em> takes, and <em>Malfoid 1</em>. The audit’s own counts do not agree on how many remain unassignable — 13 unknown in its per-singer table, 20 in its request section — so this site treats every row as blank. That is why no per-person conclusion exists yet: the 13 unnamed files sit at 24 dB crest, −12.0 dBFS and 18 dB signal-to-noise, against 14 dB / −3.0 / 41 dB and 14 dB / −4.6 / 48 dB for the named ones, and nobody can say whether that is a person, a room or a setup. <a href="artists.html">Fill the mapping in here</a>.</p>
+        </li>
+        <li>
+          <h3>One take against a click — declined, optional</h3>
+          <p>It would buy the one thing the audit admits it cannot measure: rushing and dragging. The timing column is quantised to 23.2 ms steps and the beat grid is inferred from the singing it judges, so timing stays “cannot be measured” until one take has an external clock. <strong>Not required for any number on this site.</strong></p>
+        </li>
+        <li>
+          <h3>One dry vocal bounce — declined, optional</h3>
+          <p>No backing, no reverb, no processing. It would buy the difference between a voice problem and a mix problem, and it is the single most useful file to hand a teacher. <strong>Not required for any number on this site.</strong> Until it exists, the pitch figures stay a slightly pessimistic upper bound.</p>
+        </li>
+        <li>
+          <h3>The three gated files, re-exported</h3>
+          <p><em>Flos</em>, <em>Help</em> and <em>Propose</em> have absolute digital silence between phrases (<span class="num">−240 dBFS</span>) — a gate or a silence-removal export, not a performance. Their signal-to-floor is undefined, not excellent, and their phrase lengths are upper bounds. Re-export with the room tone intact, or re-record: two of the three also look like octave errors. Free, and a setting, not a session.</p>
+        </li>
+        <li>
+          <h3>Coverage</h3>
+          <p>Five files were cut by the time box (<em>EGIRL tutorial</em>, <em>Lemon melon cookie</em>, <em>Malfoid 2</em>, <em>Toxic D2</em>, <em>Writing on the wall D2</em>) and one failed outright (<em>Daddy Daddy Do 2</em>). <em>Toxic</em> and <em>Writing on the wall</em> are in scope as material if you sing them; one ordinary take of each is enough to start.</p>
+        </li>
+      </ul>
+    </section>
+
+    <div class="onward" style="margin-top:80px">
+      <a href="plan.html">
+        <span class="label">Go back</span>
+        <span class="big">The eight weeks<span class="arrow">→</span></span>
+      </a>
+      <a href="index.html">
+        <span class="label">Start over</span>
+        <span class="big">The verdict and the seven issues<span class="arrow">→</span></span>
+      </a>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <span>Quarter Tone — no URLs are invented on this page. The sources are named, not verified.</span>
+    <span><a href="index.html#limits-h">Limits of the numbers</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

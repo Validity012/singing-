@@ -1,0 +1,411 @@
+{
+ "source": "audit/results/audit.csv",
+ "note": "Per-file numbers copied unchanged from the audit CSV. Phrase = longest phrase in the file (max_phrase_s); S/N = snr_est_db. Labels are de-identified: song plus take only, no singer names.",
+ "files": [
+  {
+   "id": "1",
+   "label": "A Better Tomorrow D2",
+   "song": "A Better Tomorrow",
+   "pitch": 26.5,
+   "within25": 47.0,
+   "onset": 20.3,
+   "phrase": 18.92,
+   "snr": 44.6,
+   "notes": 285,
+   "flags": []
+  },
+  {
+   "id": "3",
+   "label": "Birdbrain COLLAB",
+   "song": "Birdbrain",
+   "pitch": 24.8,
+   "within25": 50.8,
+   "onset": 18.0,
+   "phrase": 8.46,
+   "snr": 31.0,
+   "notes": 313,
+   "flags": []
+  },
+  {
+   "id": "2",
+   "label": "Birdbrain D2",
+   "song": "Birdbrain",
+   "pitch": 24.9,
+   "within25": 50.5,
+   "onset": 21.9,
+   "phrase": 20.1,
+   "snr": 41.0,
+   "notes": 325,
+   "flags": []
+  },
+  {
+   "id": "4",
+   "label": "Bocchi 1",
+   "song": "Bocchi",
+   "pitch": 28.5,
+   "within25": 44.7,
+   "onset": 15.8,
+   "phrase": 6.46,
+   "snr": 28.0,
+   "notes": 38,
+   "flags": []
+  },
+  {
+   "id": "5",
+   "label": "Bocchi 2",
+   "song": "Bocchi",
+   "pitch": 29.1,
+   "within25": 38.5,
+   "onset": 15.4,
+   "phrase": 3.2,
+   "snr": 19.4,
+   "notes": 13,
+   "flags": []
+  },
+  {
+   "id": "6",
+   "label": "Bocchi 3",
+   "song": "Bocchi",
+   "pitch": 16.7,
+   "within25": 58.1,
+   "onset": 22.0,
+   "phrase": 3.72,
+   "snr": 21.8,
+   "notes": 43,
+   "flags": []
+  },
+  {
+   "id": "7",
+   "label": "Bocchi 4",
+   "song": "Bocchi",
+   "pitch": 23.9,
+   "within25": 61.5,
+   "onset": 22.1,
+   "phrase": 3.16,
+   "snr": 19.8,
+   "notes": 13,
+   "flags": []
+  },
+  {
+   "id": "8",
+   "label": "Bocchi FINAL",
+   "song": "Bocchi",
+   "pitch": 18.9,
+   "within25": 68.2,
+   "onset": 11.3,
+   "phrase": 2.94,
+   "snr": 17.4,
+   "notes": 22,
+   "flags": []
+  },
+  {
+   "id": "9",
+   "label": "Bunny girl",
+   "song": "Bunny girl",
+   "pitch": 23.6,
+   "within25": 53.4,
+   "onset": 18.1,
+   "phrase": 4.1,
+   "snr": 28.1,
+   "notes": 58,
+   "flags": [
+    "octave"
+   ]
+  },
+  {
+   "id": "10",
+   "label": "Chainsaw man D1",
+   "song": "Chainsaw man",
+   "pitch": 25.3,
+   "within25": 49.3,
+   "onset": 17.6,
+   "phrase": 17.58,
+   "snr": 28.7,
+   "notes": 288,
+   "flags": []
+  },
+  {
+   "id": "13",
+   "label": "Cicada",
+   "song": "Cicada",
+   "pitch": 28.3,
+   "within25": 43.1,
+   "onset": 12.9,
+   "phrase": 42.84,
+   "snr": 103.8,
+   "notes": 411,
+   "flags": [
+    "octave"
+   ]
+  },
+  {
+   "id": "14",
+   "label": "Coffee",
+   "song": "Coffee",
+   "pitch": 30.0,
+   "within25": 43.3,
+   "onset": 17.0,
+   "phrase": 95.02,
+   "snr": 112.9,
+   "notes": 476,
+   "flags": [
+    "octave"
+   ]
+  },
+  {
+   "id": "15",
+   "label": "Constellation Solo D1",
+   "song": "Constellation Solo",
+   "pitch": 24.9,
+   "within25": 50.0,
+   "onset": 16.9,
+   "phrase": 3.42,
+   "snr": 14.8,
+   "notes": 70,
+   "flags": []
+  },
+  {
+   "id": "16",
+   "label": "Constellation Solo D2",
+   "song": "Constellation Solo",
+   "pitch": 23.4,
+   "within25": 54.9,
+   "onset": 22.2,
+   "phrase": 3.06,
+   "snr": 16.8,
+   "notes": 82,
+   "flags": []
+  },
+  {
+   "id": "17",
+   "label": "Daddy Daddy Do 1",
+   "song": "Daddy Daddy Do",
+   "pitch": 22.8,
+   "within25": 58.9,
+   "onset": 14.8,
+   "phrase": 2.98,
+   "snr": 17.4,
+   "notes": 56,
+   "flags": []
+  },
+  {
+   "id": "19",
+   "label": "Daddy Daddy Do D2",
+   "song": "Daddy Daddy Do",
+   "pitch": 21.7,
+   "within25": 58.6,
+   "onset": 16.3,
+   "phrase": 2.0,
+   "snr": 20.1,
+   "notes": 58,
+   "flags": []
+  },
+  {
+   "id": "20",
+   "label": "Date night D2",
+   "song": "Date night",
+   "pitch": 24.3,
+   "within25": 51.1,
+   "onset": 23.1,
+   "phrase": 7.9,
+   "snr": 38.6,
+   "notes": 270,
+   "flags": []
+  },
+  {
+   "id": "21",
+   "label": "Dear Maria D2",
+   "song": "Dear Maria",
+   "pitch": 25.1,
+   "within25": 49.4,
+   "onset": 15.1,
+   "phrase": 12.76,
+   "snr": 39.7,
+   "notes": 261,
+   "flags": []
+  },
+  {
+   "id": "22",
+   "label": "EGIRL FINAL",
+   "song": "EGIRL",
+   "pitch": 5.1,
+   "within25": 72.7,
+   "onset": 8.5,
+   "phrase": 2.7,
+   "snr": 15.4,
+   "notes": 11,
+   "flags": []
+  },
+  {
+   "id": "25",
+   "label": "EGIRL test 1",
+   "song": "EGIRL",
+   "pitch": 26.0,
+   "within25": 0.0,
+   "onset": null,
+   "phrase": 4.48,
+   "snr": 22.8,
+   "notes": 1,
+   "flags": [
+    "single"
+   ]
+  },
+  {
+   "id": "23",
+   "label": "EGIRL test 2",
+   "song": "EGIRL",
+   "pitch": 17.1,
+   "within25": 100.0,
+   "onset": null,
+   "phrase": 1.98,
+   "snr": 13.1,
+   "notes": 1,
+   "flags": [
+    "single"
+   ]
+  },
+  {
+   "id": "24",
+   "label": "EGIRL test 3",
+   "song": "EGIRL",
+   "pitch": 26.4,
+   "within25": 50.0,
+   "onset": 13.6,
+   "phrase": 2.34,
+   "snr": 17.6,
+   "notes": 18,
+   "flags": []
+  },
+  {
+   "id": "27",
+   "label": "Flos D1",
+   "song": "Flos",
+   "pitch": 29.6,
+   "within25": 41.6,
+   "onset": 16.7,
+   "phrase": 38.0,
+   "snr": null,
+   "notes": 502,
+   "flags": [
+    "octave",
+    "gated"
+   ]
+  },
+  {
+   "id": "28",
+   "label": "Help D1",
+   "song": "Help",
+   "pitch": 28.1,
+   "within25": 42.7,
+   "onset": 12.6,
+   "phrase": 12.38,
+   "snr": null,
+   "notes": 232,
+   "flags": [
+    "octave",
+    "gated"
+   ]
+  },
+  {
+   "id": "29",
+   "label": "La vie en rose D1",
+   "song": "La vie en rose",
+   "pitch": 24.7,
+   "within25": 51.1,
+   "onset": 17.1,
+   "phrase": 17.96,
+   "snr": 43.1,
+   "notes": 225,
+   "flags": []
+  },
+  {
+   "id": "31",
+   "label": "Looping the rooms D1",
+   "song": "Looping the rooms",
+   "pitch": 26.6,
+   "within25": 47.7,
+   "onset": 17.6,
+   "phrase": 13.06,
+   "snr": 38.3,
+   "notes": 155,
+   "flags": [
+    "octave"
+   ]
+  },
+  {
+   "id": "32",
+   "label": "Lover girl D1",
+   "song": "Lover girl",
+   "pitch": 28.0,
+   "within25": 45.6,
+   "onset": 19.7,
+   "phrase": 28.32,
+   "snr": 37.5,
+   "notes": 274,
+   "flags": []
+  },
+  {
+   "id": "33",
+   "label": "Malfoid 1",
+   "song": "Malfoid",
+   "pitch": 16.4,
+   "within25": 60.0,
+   "onset": 23.0,
+   "phrase": 5.32,
+   "snr": 24.5,
+   "notes": 35,
+   "flags": []
+  },
+  {
+   "id": "35",
+   "label": "Moechakka D2",
+   "song": "Moechakka",
+   "pitch": 22.9,
+   "within25": 55.7,
+   "onset": 18.4,
+   "phrase": 13.02,
+   "snr": 46.0,
+   "notes": 176,
+   "flags": []
+  },
+  {
+   "id": "36",
+   "label": "Propose D1",
+   "song": "Propose",
+   "pitch": 33.0,
+   "within25": 39.8,
+   "onset": 3.1,
+   "phrase": 70.98,
+   "snr": null,
+   "notes": 369,
+   "flags": [
+    "octave",
+    "gated"
+   ]
+  },
+  {
+   "id": "12",
+   "label": "Snake oil",
+   "song": "Snake oil",
+   "pitch": 24.5,
+   "within25": 51.6,
+   "onset": 19.2,
+   "phrase": 68.14,
+   "snr": 53.7,
+   "notes": 376,
+   "flags": []
+  },
+  {
+   "id": "11",
+   "label": "Snake oil P2",
+   "song": "Snake oil",
+   "pitch": 26.5,
+   "within25": 46.9,
+   "onset": 18.1,
+   "phrase": 36.6,
+   "snr": 48.3,
+   "notes": 318,
+   "flags": []
+  }
+ ]
+}
